@@ -1,0 +1,1131 @@
+{
+  "name" : "project-template",
+  "version" : "1.0.0",
+  "parameters" : { },
+  "components" : {
+    "Circuits" : [ ],
+    "Pipelines" : [ ],
+    "ApplicationAlerts" : [ ],
+    "Add-onServices" : [ ],
+    "WebClient" : [ ],
+    "Cron" : [ ],
+    "SchedulingJobpool" : [ ],
+    "Filestore" : [ ],
+    "Mail" : [ ],
+    "Zia" : [ ],
+    "NoSql" : [ ],
+    "Datastore" : [ {
+      "type" : "table",
+      "name" : "Instructors",
+      "properties" : {
+        "table_name" : "Instructors"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-name",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "name",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-title",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "title",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-bio",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "bio",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-avatar",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "avatar",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-students",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "students",
+        "data_type" : "int",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-courses",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "courses",
+        "data_type" : "int",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-rating",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 4,
+        "column_name" : "rating",
+        "data_type" : "double",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 15
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-specialties",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "specialties",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "column",
+      "name" : "Instructors-id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Instructors",
+        "table_name" : "Instructors",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Instructors-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "Instructors"
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Instructors-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "Instructors"
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Instructors-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "Instructors"
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Instructors-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "Instructors"
+      },
+      "dependsOn" : [ "Datastore.table.Instructors" ]
+    }, {
+      "type" : "table",
+      "name" : "QuizQuestions",
+      "properties" : {
+        "table_name" : "QuizQuestions"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "QuizQuestions-question",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "question",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "QuizQuestions",
+        "table_name" : "QuizQuestions",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "column",
+      "name" : "QuizQuestions-options",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "options",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "QuizQuestions",
+        "table_name" : "QuizQuestions",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "column",
+      "name" : "QuizQuestions-id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "id",
+        "data_type" : "int",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "QuizQuestions",
+        "table_name" : "QuizQuestions",
+        "max_length" : 10
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "column",
+      "name" : "QuizQuestions-correctAnswer",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "correctAnswer",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "QuizQuestions",
+        "table_name" : "QuizQuestions",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "QuizQuestions-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "QuizQuestions"
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "QuizQuestions-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "QuizQuestions"
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "QuizQuestions-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "QuizQuestions"
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "QuizQuestions-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "QuizQuestions"
+      },
+      "dependsOn" : [ "Datastore.table.QuizQuestions" ]
+    }, {
+      "type" : "table",
+      "name" : "Lessons",
+      "properties" : {
+        "table_name" : "Lessons"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-title",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "title",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-duration",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "duration",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-isCompleted",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "isCompleted",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "default_value" : "false",
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "data_type" : "boolean",
+        "search_index_enabled" : false,
+        "max_length" : 50
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-type",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "type",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-section_id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "section_id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Lessons",
+        "table_name" : "Lessons",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "column",
+      "name" : "Lessons-course_id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "course_id",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "table_id" : "Lessons",
+        "parent_table" : "CourseCurriculum",
+        "table_name" : "Lessons",
+        "constraint_type" : "ON-DELETE-SET-NULL",
+        "data_type" : "foreign key",
+        "parent_column" : "ROWID",
+        "search_index_enabled" : false,
+        "max_length" : 50
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum", "Datastore.table.Lessons", "Datastore.column.ROWID" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Lessons-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "Lessons"
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Lessons-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "Lessons"
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Lessons-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "Lessons"
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Lessons-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "Lessons"
+      },
+      "dependsOn" : [ "Datastore.table.Lessons" ]
+    }, {
+      "type" : "table",
+      "name" : "CourseCurriculum",
+      "properties" : {
+        "table_name" : "CourseCurriculum"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "CourseCurriculum-title",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "title",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "CourseCurriculum",
+        "table_name" : "CourseCurriculum",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "column",
+      "name" : "CourseCurriculum-id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "CourseCurriculum",
+        "table_name" : "CourseCurriculum",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "column",
+      "name" : "CourseCurriculum-duration",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "duration",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "CourseCurriculum",
+        "table_name" : "CourseCurriculum",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "CourseCurriculum-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "CourseCurriculum"
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "CourseCurriculum-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "CourseCurriculum"
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "CourseCurriculum-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "CourseCurriculum"
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "CourseCurriculum-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "CourseCurriculum"
+      },
+      "dependsOn" : [ "Datastore.table.CourseCurriculum" ]
+    }, {
+      "type" : "table",
+      "name" : "EnrolledCourses",
+      "properties" : {
+        "table_name" : "EnrolledCourses"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "EnrolledCourses-user_id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "user_id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "EnrolledCourses",
+        "table_name" : "EnrolledCourses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "column",
+      "name" : "EnrolledCourses-course_id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "course_id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "EnrolledCourses",
+        "table_name" : "EnrolledCourses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "EnrolledCourses-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "EnrolledCourses"
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "EnrolledCourses-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "EnrolledCourses"
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "EnrolledCourses-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "EnrolledCourses"
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "EnrolledCourses-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "EnrolledCourses"
+      },
+      "dependsOn" : [ "Datastore.table.EnrolledCourses" ]
+    }, {
+      "type" : "table",
+      "name" : "Courses",
+      "properties" : {
+        "table_name" : "Courses"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-title",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "title",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-instructor",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "instructor",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-description",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "description",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-category",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "category",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-level",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "level",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-price",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 4,
+        "column_name" : "price",
+        "data_type" : "double",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 15
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-discount",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 4,
+        "column_name" : "discount",
+        "data_type" : "double",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 15
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-rating",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 4,
+        "column_name" : "rating",
+        "data_type" : "double",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 15
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-ratingCount",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "ratingCount",
+        "data_type" : "int",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-students",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "students",
+        "data_type" : "int",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-duration",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "duration",
+        "data_type" : "varchar",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 255
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-image",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "image",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "column",
+      "name" : "Courses-id",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "id",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "Courses",
+        "table_name" : "Courses",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Courses-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "Courses"
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "Courses-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "Courses"
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Courses-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "Courses"
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "Courses-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "Courses"
+      },
+      "dependsOn" : [ "Datastore.table.Courses" ]
+    }, {
+      "type" : "table",
+      "name" : "videoUrls",
+      "properties" : {
+        "table_name" : "videoUrls"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "column",
+      "name" : "videoUrls-courseId",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "courseId",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "videoUrls",
+        "table_name" : "videoUrls",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "column",
+      "name" : "videoUrls-lessonId",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "lessonId",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "videoUrls",
+        "table_name" : "videoUrls",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "column",
+      "name" : "videoUrls-videoUrl",
+      "properties" : {
+        "audit_consent" : false,
+        "decimal_digits" : 2,
+        "column_name" : "videoUrl",
+        "data_type" : "text",
+        "is_unique" : false,
+        "is_mandatory" : false,
+        "search_index_enabled" : false,
+        "table_id" : "videoUrls",
+        "table_name" : "videoUrls",
+        "max_length" : 10000
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "videoUrls-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "table_scope" : "GLOBAL",
+        "type" : "App Administrator",
+        "table_name" : "videoUrls"
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "tableScope",
+      "name" : "videoUrls-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "table_scope" : "GLOBAL",
+        "type" : "App User",
+        "table_name" : "videoUrls"
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "videoUrls-App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "type" : "App Administrator",
+        "table_permissions" : [ "SELECT", "UPDATE", "INSERT", "DELETE" ],
+        "table_name" : "videoUrls"
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    }, {
+      "type" : "tablePermission",
+      "name" : "videoUrls-App User",
+      "properties" : {
+        "role_name" : "App User",
+        "type" : "App User",
+        "table_permissions" : [ "SELECT" ],
+        "table_name" : "videoUrls"
+      },
+      "dependsOn" : [ "Datastore.table.videoUrls" ]
+    } ],
+    "Authentication" : [ {
+      "type" : "emailTemplates",
+      "name" : "1",
+      "properties" : {
+        "subject" : "Welcome to %APP_NAME%",
+        "template_type" : 1,
+        "message" : "<p>Hello %FIRST_NAME% %LAST_NAME%,</p>\n<p>You have been invited to join %APP_NAME%. You can access the app from this link:</p>\n<p><a href='%LINK%'>%LINK%</a></p>\n<p>You are assigned to the role %ROLE_NAME% in this app.</p>\n<p>If you didn’t ask to join the application or if you think this was a mistake, you can ignore this email.</p>\n<p>Thanks,</p>\n<p>%APP_NAME% team</p>\n"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "emailTemplates",
+      "name" : "2",
+      "properties" : {
+        "subject" : "Password Reset for %APP_NAME%",
+        "template_type" : 2,
+        "message" : "<p>Hello %FIRST_NAME% %LAST_NAME%,</p>\n<p>Follow this link to reset your %APP_NAME% password for your %EMAIL% account.</p>\n<p><a href='%LINK%'>%LINK%</a></p>\n<p>If you didn’t ask to reset your password, you can ignore this email.</p>\n<p>Thanks,</p>\n<p>Your %APP_NAME% team</p>"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "emailTemplates",
+      "name" : "3",
+      "properties" : {
+        "subject" : "OTP verification for %APP_NAME%",
+        "template_type" : 3,
+        "message" : "<p>Hello %FIRST_NAME% %LAST_NAME%,</p>\n<p>Please use the following one-time password to reset your %APP_NAME% password.</p>\n<p>%OTP_VALIDITY_TEXT%</p>\n<p style=\"font-size: larger;\"><b>%OTP%</b></p>\n<p>If you didn’t ask to reset your password, you can ignore this email.</p>\n<p>Thanks,</p>\n<p>Your %APP_NAME% team</p>"
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "roles",
+      "name" : "App Administrator",
+      "properties" : {
+        "role_name" : "App Administrator",
+        "description" : "Admin Role for the application",
+        "type" : "App Administrator",
+        "is_default" : false
+      },
+      "dependsOn" : [ "Authentication.roles.App User" ]
+    }, {
+      "type" : "roles",
+      "name" : "App User",
+      "properties" : {
+        "role_name" : "App User",
+        "description" : "User Role for the application",
+        "type" : "App User",
+        "is_default" : true
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "SignupConfiguration",
+      "name" : "signup-configuration",
+      "properties" : {
+        "app_account_meta" : {
+          "limit" : 1000,
+          "type" : 0
+        },
+        "custom_validation" : false,
+        "public_signup" : true,
+        "url_preference" : 0,
+        "status" : {
+          "embedded_auth" : false,
+          "third_party_auth" : false,
+          "hosted_auth" : true
+        }
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "HostedLogin",
+      "name" : "hosted-login",
+      "properties" : {
+        "config" : {
+          "is_logo_present" : false,
+          "company_name" : "",
+          "colors" : {
+            "background_color" : "#dce7ff",
+            "primary_color" : "#0059e9"
+          }
+        }
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "AuthorizedDomains",
+      "name" : "estatify.onslate.com",
+      "properties" : {
+        "cors" : true,
+        "domain" : "estatify.onslate.com",
+        "iframe" : true
+      },
+      "dependsOn" : [ ]
+    }, {
+      "type" : "SignInMethod",
+      "name" : "Zoho",
+      "properties" : {
+        "is_enabled" : true,
+        "auth_type" : "Zoho",
+        "scopes" : [ ],
+        "client_name" : "SlateTemplateApps"
+      },
+      "dependsOn" : [ ]
+    } ],
+    "SecurityRules" : [ {
+      "type" : "rules",
+      "name" : "security-rules",
+      "properties" : {
+        "advancedio" : {
+          "estatify_routes_handler" : [ {
+            ".*" : {
+              "methods" : [ "GET", "POST", "DELETE", "PUT", "PATCH" ],
+              "authentication" : "optional"
+            }
+          } ]
+        }
+      },
+      "dependsOn" : [ ]
+    } ],
+    "SchedulingCron" : [ ],
+    "Cache" : [ {
+      "type" : "segment",
+      "name" : "Default",
+      "properties" : {
+        "segment_name" : "Default"
+      },
+      "dependsOn" : [ ]
+    } ]
+  }
+}
